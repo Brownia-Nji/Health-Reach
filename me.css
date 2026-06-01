@@ -1,0 +1,164 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    text-align: center;
+    justify-content: center;
+    image-rendering: auto;
+    border-image: 50%;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: #fff;
+    box-shadow: 0 0 20px 0 black;
+    padding: 1rem 0;
+    z-index: 10;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 2rem;
+    color: black;
+}
+#reach{
+    position: relative;
+    color: rgb(12, 203, 203) ;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 20px;
+}
+
+.navbar .nav-links a {
+    text-decoration: none;
+    color: rgb(12, 203, 203) ;
+    font-size: 1.2rem;
+}
+
+.navbar .nav-links a:hover {
+    color: #007bff;
+}
+
+.container-text{
+    width: 80%;
+    margin: auto;
+    margin-top: 10%;
+}
+
+.container-text h3 {
+    font-size: 25px;
+    color: rgb(12, 203, 203);
+    text-decoration: underline;
+    margin-bottom: 1%;
+}
+
+em{
+    font-size: 16px;
+    font-weight: 600;
+    font-family: monospace;
+    margin-bottom: 5%;
+}
+
+h1{
+    font-size: 35px;
+    color:rgb(15, 14, 61);
+    margin-bottom: 1%;
+}
+
+.mission, .vission, .story{
+    position: relative;
+    text-align: center;
+    margin-bottom: 3%;  
+}
+
+.mission, p .vission, p .story, p:not(#foot){
+    color: #333;
+    font-size: 18px;
+    font-weight: 530;
+    line-height: 22px;
+    word-spacing: 2px;
+    letter-spacing: .5px;
+}
+.slider-container {
+    overflow: hidden;
+    width: 100%; /* Adjust as needed */
+  }
+  
+  .slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+  
+  .slide {
+    min-width: 300px; /* Adjust as needed */
+    text-align: center;
+    margin-right: 20px; /* Add gap between slides */
+  }
+  
+  .slide img {
+    width: 100%;
+    height: 400px;
+    
+  }
+  
+  .caption {
+    font-size: 20px;
+    color: rgb(12, 203, 203);
+    margin-top: 5px;
+  }
+  h4{
+    color: rgb(15, 14, 61);
+    margin-top: 1%;
+  }
+  .members{
+    width: 90%;
+    margin: auto;
+  }
+
+.members h1{
+    font-size: 35px;
+    color:rgb(15, 14, 61);
+    margin-bottom: 5%;
+}
+
+button{
+    color: white;
+    background: rgb(15, 14, 61);
+    padding: 10px 25px;
+    border-radius: 50px;
+    margin: 2em 0;
+}
+
+.footer {
+    background: rgb(13, 13, 82);
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}

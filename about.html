@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Health Reach</title>
+    <link rel="stylesheet" href="me.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">Health <span id="reach"> Reach </span> </h1>
+                <ul class="nav-links">
+                    <li><a href="../main.php">Home</a></li>
+                    <li><a href="../hospitals/hospitals.php">Hospitals</a></li>
+                    <li><a href="../contact/contacts.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+        <section id="main">
+                <main class="main-content">
+                    <div class="container-text">
+                        <h3> ABOUT US </h3>
+                        <p> <em> WELCOME TO HEALTH REACH </em></p>
+
+                            <div class="story">
+                                <h1>Who We Are</h1>
+                                <p>
+                                   Health Reach is dedicated to connecting users with the best healthcare facilities and professionals. 
+                                   Our platform simplifies the process of finding suitable healthcare options, booking appointments,
+                                    and contacting hospitals in emergencies.
+                                </p>
+                            </div>
+
+                            <div class="mission">
+                                <h1>Our Mission </h1>
+                                <p>
+                                    Our mission is to enhance the quality of healthcare by delivering cutting-edge management systems
+                                    that streamline operations, improve patient outcomes, and reduce costs. We strive to empower
+                                    healthcare professionals with the tools they need to provide exceptional care.
+                                </p>
+                            </div>
+
+                            <div class="vission">
+                                <h1>Our Vision </h1>
+                                <p>
+                                    We envision a world where everyone can effortlessly access the best healthcare facilities and professionals.
+                                     By leveraging technology, we strive to make healthcare more accessible, efficient, and responsive to the 
+                                     needs of all users.
+                                </p>   
+                            </div>
+                        </div>
+                </main>
+
+                <div class="members"> 
+                    <h1> Meet Our Awesome Team Members </h1>
+                <div class="slider-container">
+                    <div class="slider">
+                      <div class="slide">
+                        <img src="pictures/Brownia.jpg" class="card-img-top" alt="student 1" height="400px" width="350px">
+                        <h3 class="caption">Browmia Nji</h3>
+                        <h4 class="card-text"><i> CEO/Project Overseer </i></h4>
+                        <p id="para"><strong>Brownia</strong> is a Software Engineering student at HIBMAT University Buea Cameroon, in Africa pursuing a promising career in Technology.</p>
+                      </div>
+
+                      <div class="slide">
+                        <img src="pictures/Randolph.jpg" class="card-img-top" alt="student 2" height="400px" width="350px">
+                        <h3 class="caption">Akijika Randolph</h3>
+                        <h4 class="card-text"> <i> Head Of Software Developers </i> </h4>
+                        <p id="para"> <strong> Randolph </strong> is a Software Engineering student at the University of Buea Cameroon, in Africa dedicated to building a successful career in Technology.</p>
+                      </div>
+
+                      <div class="slide">
+                        <img src="pictures/Dedan.jpg" class="card-img-top" alt="student 3" height="400px" width="350px">
+                        <h3 class="caption">Mcwih Dedan </h3>
+                        <h4 class="card-text"> <i>Assistant Head Of Software Developers </i></h4>
+                        <p id="para"> <strong> Dedan </strong> is a Software Engineering student at the University of Buea Cameroon, in Africa aiming to excel in the Tech Industry.</p>
+                      </div>
+
+                      <div class="slide">
+                        <img src="pictures/Treassure.jpg" class="card-img-top" alt="student 4" height="400px" width="350px">
+                        <h3 class="caption">Luh Treassure</h3>
+                        <h4 class="card-text"><i>Software Developer</i></h4>
+                        <p id="para"> <strong>Treasure </strong> is actively working towards a Bachelor of Science degree in Software Engineering at the University of Buea, situated in Cameroon, Africa.</p>
+                      </div>
+
+                      <div class="slide">
+                        <img src="pictures/Falon.jpg" class="card-img-top" alt="student 5" height="400px" width="350px">
+                        <h3 class="caption">Anna Falon</h3>
+                        <h4 class="card-text"> <i>Software Developer</i></h4>
+                        <p id="para"><strong>Falon</strong> is currently enrolled in a Bachelor of Science program in Software Engineering at the University of Buea, situated in Cameroon, Africa.</p>
+                      </div>
+                    </div>
+                </div>
+                <button id="next">Next</button>
+            </div>
+        </section>
+
+    <!-- Footer -->
+    <section class="footer"> 
+        <footer>
+            <div class="container">
+                <p id="foot">&copy; 2024 Health Reach. All rights reserved.</p>
+            </div>
+        </footer>
+    </section>   
+    <script>
+
+        const slider = document.querySelector('.slider');
+        const slides = document.querySelectorAll('.slide');
+        const nextButton = document.getElementById('next');
+        let currentIndex = 0;
+
+        nextButton.addEventListener('click', () => {
+        currentIndex = (currentIndex + 1) % slides.length;
+        slider.style.transform = `translateX(-${currentIndex * (120 + 20)}px)`; // Adjust based on slide width + gap
+        });
+
+
+    </script>
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.min.js"></script>
+</body>
+</html>

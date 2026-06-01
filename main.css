@@ -1,0 +1,707 @@
+*{
+    padding: 0;
+    margin: 0%;
+    font-family: sans-serif;
+    box-sizing: border-box;
+
+}
+
+/* Main Overview */
+.main-overview{
+    position: relative;
+    height: 100vh;
+    max-width: 100%;
+    background-image:linear-gradient( #33333384,#cccccc54), url(img/background.jpg);
+    background-attachment: scroll ;
+    background-position: center;
+    background-size: cover;
+
+}
+
+/* Navigation Bar On Meduim Scree */
+.nav-bar-open-medium-screen, .nav-bar-close-medium-screen{
+    display: none;
+}
+
+@media screen and (max-width: 700px ) {
+    .meduim-screen-top-navigation-bar{
+        display: block;
+        position: fixed;
+        min-width: 100%;
+        padding: 15px ;
+        box-shadow: 0 0 20px 0 black;
+        z-index: 10;
+        background: white ;
+    }
+
+    .header h1{
+        position: relative;
+        float: left;
+        font-size: 30px ;
+    }
+
+    .header button{
+        float: right ;
+        padding: 5px 14px;
+        border-radius: 5px ;
+    }
+
+    .nav-bar-open-medium-screen{
+        display: block;
+        top: 0%;
+        color: black ;
+        background: white;
+    }
+    
+    .nav-bar-open-medium-screen, .nav-bar-close-medium-screen{
+        display: block;
+        padding: 5px 22px ;
+        z-index: 1;
+    }
+}
+
+.top-navigation-bar{
+    display: flex;
+    position: fixed;
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+    padding: 20px 100px ;
+    background: white;
+    z-index: 10;
+    box-shadow: 0 0 20px 0 black;
+}
+
+.top-navigation-bar h1{
+    font-size: 45px;
+    margin-right: 20px ;
+    font-family: 'Times New Roman', Times, serif ;
+
+}
+
+.top-navigation-bar h3{
+    margin: auto;
+    font-family: sans-serif;
+}
+
+.sub-main-header{
+    font-size: 16px;
+    color:  rgb(12, 203, 203) ;
+}
+
+.navigation-bar{
+    position: -webkit-sticky; /* Safari */
+    position: sticky;
+    width: 100%;
+    padding-top: 4%;
+    z-index: 1;
+}
+
+.navigation-links ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0 100px;
+    overflow: hidden;
+    background-color: rgb(13, 13, 82);
+}
+  
+.navigation-links ul li {
+    float: left;
+    margin: auto;
+}
+  
+.navigation-links ul li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 20px 16px;
+    font-size: 20px;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+.navigation-links ul li a:hover:not(.active , .singin){
+    background-color: rgba(10, 10, 49, 0.731);
+    border-radius: 5px;
+}
+
+.active {
+    color: white;
+    background-color: #4cafac;
+    border-radius: 5px;
+    box-shadow: 0 0 20px 0 black;
+    font-weight: 600;
+    
+  }
+
+/* Media Queries */
+/* For screens 1000px and below */
+@media screen and (max-width: 1000px) {
+    .top-navigation-bar {
+        padding: 20px 50px;
+    }
+
+    .navigation-links ul {
+        padding: 0 50px;
+    }
+
+    .navigation-links ul li a {
+        padding: 15px 10px;
+        font-size: 18px;
+    }
+}
+
+/* For screens 700px and below */
+@media screen and (max-width: 700px ) {
+    .top-navigation-bar{
+      display: none;
+    }
+
+    .navigation-links ul{
+        position: absolute;
+        color: white;
+        height: 60vh;
+        width: 100px;
+        margin-top: 50px;
+        z-index: 10;
+    }
+
+    .singin{
+        display: none ;
+    }
+    .active{
+        background: none;
+    }
+
+}
+
+.main-text{
+    position: absolute;
+    color: white;
+    top: 55%;
+    left: 50%;
+    width: 90%;
+    padding: 50px 40px;
+    text-align: left ;
+    transform: translate(-50% , -50%);
+    z-index: 0.5;
+}
+
+.main-text h3{
+    color: rgb(15, 14, 61) ;
+    text-decoration: underline;
+    font-size: 30px;
+    font-weight: 550;
+    margin-bottom: 10px;
+}
+
+.main-text h1{
+    color: white;
+    font-size: 70px;
+    font-weight: 600;
+    font-family: monospace;
+    width: 100%;
+}
+
+.main-text h4{
+    position: relative;
+    padding-top: 40px ;
+}
+
+.main-text h4 a{
+    text-decoration: none;
+    padding: 20px 18px ;
+    color: white  ;
+    background-color: rgb(15, 14, 61) ;
+    border-radius: 50px ;
+    font-size: 18px ;
+}
+
+.main-text h4 a:hover{
+    color: rgb(15, 14, 61);
+    background: white ;
+    transition: .5s;
+}
+
+@media screen and (max-width: 700px){
+    .main-text h1{
+        text-align: center ;
+        font-size: 48px;
+    }
+    .main-text h3{
+        text-align: center;
+        font-size: 20px ;
+    }
+}
+
+
+/* CSS section for 'bout  */
+.about-us{
+    text-align: left;    
+    width: 80%;
+    margin: auto;
+    padding-top: 10px;
+    margin-top: 6%;
+}
+
+.about{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.about-item{
+    position: relative;    
+    flex-basis: 50%;
+    overflow: hidden;
+}
+
+.about-item img{
+    display: block; 
+    width: 90%;
+    border-radius: 10px ; 
+}
+
+.about-item h3 {
+    font-size: 25px;
+    color: rgb(12, 203, 203);
+    text-decoration: underline;
+    margin-bottom: 2%;
+}
+
+.about-item h1{
+    font-size: 40px;
+    color:rgb(15, 14, 61) ;
+    margin-bottom: 4%;
+}
+
+.rounded-tag{
+    display: flex;
+    flex: 1;
+    position: relative;
+    
+}
+
+.tages{
+    display: block;
+    float: left;
+    padding: 0 5px;
+   
+}
+
+.tages h4{
+    text-align: center;
+    background: rgba(142, 172, 172, 0.409) ;
+    padding: 15px;
+    border-radius: 30% ;
+}
+
+small{
+    position: relative;
+    color: rgb(12, 203, 203);
+}
+
+@media screen and (max-width: 700px ) {
+    .about{
+        flex: 1;
+        flex-direction: column;
+    } 
+    .about-item img{
+        height: 450px ;
+        margin-bottom: 10%;
+    }
+
+}
+
+
+/* CSS section for hospital patnership */
+.patnership-hospitals, .container  {
+    text-align: center;    
+    width: 100%;
+    margin: auto;
+    padding-top: 10px;
+    margin-top: 5%;
+}
+
+.patnership-hospitals h3, .contact-main h3 {
+    text-align: center;
+    font-size: 25px;
+    color: rgb(12, 203, 203);
+    text-decoration: underline;
+    margin-bottom: 1%;
+}
+
+.patnership-hospitals h1, .contact-main h1{
+    font-size: 40px;
+    color:rgb(15, 14, 61) ;
+    margin-bottom: 3%;
+}
+
+/* css for hospitsl displaying from the db */
+.hospital {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.185);
+    border-radius: 10px;
+    margin: 35px 20px;
+    color: white;
+    background: rgb(5, 5, 72);
+    margin-top: -0em;
+}
+
+.hospital:hover {
+    transform: translateY(5px);
+    transition: .5s;
+}
+
+.hospital img {
+    width: 320px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.hospital-info{
+    text-align: center;
+    padding: 10px;
+}
+
+.hospital-info h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;  
+    font-weight: 500;
+}
+
+.hospital-info p{
+    font-size: 20px;
+    font-family: monospace;
+    font-weight: 600;
+} 
+
+.hospital-info p a{
+    color: rgb(12, 203, 203);
+    font-size: 12px ;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+/* CONTACT CSS SECTION  */
+.contact-main{
+    margin-top: 5%;
+}
+.contact-main h1, p{
+    position: relative;
+    justify-content: center;
+    text-align: center;    
+}
+.contact-main p{
+    margin-bottom: 3%;
+}
+
+.form{
+    width: 80%;
+    margin: auto;
+}
+
+.form-col{
+    flex-basis: 50%;
+}
+
+.form-row{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+.form-col div{
+    display: flex;
+    margin-bottom: 40px;
+}
+@media screen and (max-width: 700px){
+    .form-row{
+        flex: 1;
+        flex-direction: column;
+    }
+    .form-col div h4{
+        font-size: 12px;
+        line-height: 25px;
+        text-align: left;
+    }
+}
+
+/* css for the icons not implimented yet */
+
+.form-col div fa{
+    font-size: 30px;
+    color: blue;
+    margin-right: 25px;
+    margin: 10px;
+}
+
+.form-col div h4{
+    color: rgb(15, 14, 61);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 5px;
+
+}
+
+.form-col div p{
+    padding: 0;
+    font-size: 13px;
+    text-align: left;
+}
+
+.form-col input, .form-col textarea{
+    width: 100%;
+    color: rgb(7, 6, 63);
+    border: 2px solid rgb(66, 44, 110);
+    padding: 15px;
+    outline: none;
+    margin-bottom: 17px;
+    border-radius: 5px;
+}
+
+.form-col input:hover, .form-col textarea:hover{
+    border: 2px solid rgb(12, 203, 203);
+    
+}
+
+.form-col button{
+    position: relative;
+    float: left;
+    background: rgb(15, 14, 61);
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    border-radius: 20px;
+    font-weight: 600;
+    padding: 12px 14px;
+    transition: 0.5s;
+}
+
+
+.form-col button:hover{
+    box-shadow:  0 0 20px 0 rgb(15, 14, 61);
+    transition: .5s;
+}
+
+.sign-in-small-sreen{
+    display: none;
+}
+
+.radio{
+    position: relative;
+    text-align: center;
+}
+
+@media screen and (max-width: 700px){
+    .contact-main{
+        display: none;
+    }
+
+    .sign-in-small-sreen{
+        display: block;
+        margin: auto;
+        width: 80%;
+        margin-bottom: 10%;  
+    }
+
+    .form-col label{
+        color: rgb(12, 203, 203);
+        font-family: monospace;
+        margin-bottom: 3%;
+    }
+
+    #submit{
+        color: white ;
+        padding: 10px ;
+        font-size: 18px;
+        font-weight: 520;
+        margin-top: -5%;
+        border: none;
+        border-radius: 50px;
+        background: rgb(12, 203, 203) ;
+    }
+    
+    .sign-in-small-sreen h3 {
+        text-align: center;
+        font-size: 25px;
+        color: rgb(12, 203, 203);
+        text-decoration: underline;
+        margin-bottom: 2%;
+    }
+    
+    .sign-in-small-sreen h1{
+        text-align: center;
+        font-size: 40px;
+        color:rgb(15, 14, 61) ;
+        margin-bottom: 5%;
+    }
+}
+
+/* section for ai assistant */
+
+#chat-icon {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color:rgb(12, 203, 203);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: bolder;
+    box-shadow: 0 0 20px 0 black;
+}
+#chat-box {
+    display: none;
+    position: fixed;
+    bottom: 85px;
+    right: 45px;
+    width: 300px;
+    height: 400px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+#chat-box .header {
+    background-color: rgb(12, 203, 203);
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: monospace;
+}
+#chat-box .messages {
+    padding: 10px;
+    height: 300px;
+    overflow-y: auto;
+}
+#chat-box .input-area {
+    border-top: 1px solid #ddd;
+    padding: 10px;
+    display: flex;
+}
+#chat-box input[type="text"] {
+    flex: 1;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+}
+#chat-box button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background-color:rgb(12, 203, 203);
+    color: white;
+    cursor: pointer;
+}
+
+
+/* FOOTER SECSION  */
+
+.footer {
+    background-color: rgb(15, 14, 61);
+    color: white;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
+}
+
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin: 20px;
+}
+
+.footer-section h2 {
+    margin-top: 0;
+    font-size: 30px ;
+    font-family: 'Times New Roman', Times, serif ;
+}
+
+.footer-section h3{
+    margin-top: 0;
+}
+
+.footer-section p {
+    margin: 10px 0;
+    font-size: 13px;
+    text-align: left;
+    line-height: 20px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 10px 0;
+}
+
+.footer-section ul li i {
+    margin-right: 8px;
+}
+
+.footer-section ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.social-icon:hover {
+    color: #b2dfdb;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 10px ;
+    background-color: rgb(13, 13, 82) ;
+    width: 100%;
+} 
+
+.footer-bottom p{
+    text-align: left ;
+    line-height: 20px ;
+    word-spacing: 2px ;
+    letter-spacing: 1px ;
+}

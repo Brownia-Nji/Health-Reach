@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointment - Health Reach</title>
+    <link rel="stylesheet" href="appiont.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <h1 class="logo">Health <span id="reach"> Reach </span> </h1>
+                <ul class="nav-links">
+                    <li><a href="../authentication/dashboard.php">Home</a></li>
+                    <li><a href="../authentication/hosfinder.php">Hospital Finder</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Get An Appointment Today</h2>
+                <p>Your health is our priority. Book your appointment easily.</p>
+            </div>
+        </section>
+
+        <section id="appointments">
+            <div class="container">
+                <h2>Book an Appointment</h2>
+                <form id="appointment-form">
+                    <label for="name">Name </label>
+                    <input type="text" id="name" name="name" required>
+                    
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="date">Date</label>
+                    <input type="date" id="date" name="date" required>
+                    
+                    <label for="time">Time</label>
+                    <input type="time" id="time" name="time" required>
+                    
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Hi HRI"> </textarea>
+                    
+                    <button type="submit">Book Appointment</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <section class="footer"> 
+        <footer>
+            <div class="container">
+                <p>&copy; 2024 Health Reach. All rights reserved.</p>
+            </div>
+        </footer>
+    </section>
+    <script>
+        document.getElementById('appointment-form').addEventListener('submit', function(e) {
+        e.preventDefault(); // Prevents the default form submission
+
+        // Collect form data
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const date = document.getElementById('date').value;
+        const time = document.getElementById('time').value;
+        const message = document.getElementById('message').value;
+
+        // For demonstration, log the data
+        console.log(`Name: ${name}`);
+        console.log(`Email: ${email}`);
+        console.log(`Date: ${date}`);
+        console.log(`Time: ${time}`);
+        console.log(`Message: ${message}`);
+
+        // Optionally, send this data to a server using fetch or XMLHttpRequest
+
+        alert('Appointment booked successfully!');
+    });
+    </script>
+</body>
+</html>

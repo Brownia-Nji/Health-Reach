@@ -1,0 +1,198 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    text-align: center;
+    justify-content: center;
+    image-rendering: auto;
+    border-image: 50%;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.navbar {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    background: #fff;
+    box-shadow: 0 0 20px 0 black;
+    padding: 1rem 0;
+    z-index: 10;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-size: 2rem;
+    color: black;
+}
+#reach{
+    position: relative;
+    color: rgb(12, 203, 203) ;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.navbar .nav-links li {
+    margin-left: 20px;
+}
+
+.navbar .nav-links a {
+    text-decoration: none;
+    color: rgb(12, 203, 203) ;
+    font-size: 1.2rem;
+}
+
+.navbar .nav-links a:hover {
+    color: #007bff;
+}
+
+#main{
+    width: 80%;
+    margin: auto;
+    margin-top: 10%;
+}
+
+h3 {
+    font-size: 25px;
+    color: rgb(12, 203, 203);
+    text-decoration: underline;
+    margin-bottom: 2%;
+}
+
+.main-content h1, p{
+    position: relative;
+    justify-content: center;
+    text-align: center;    
+}
+.main-content p{
+    margin-bottom: 3%;
+}
+
+.form{
+    width: 80%;
+    margin: auto;
+}
+
+.form-col{
+    flex-basis: 50%;
+}
+
+.form-row{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+.form-col div{
+    display: flex;
+    margin-bottom: 40px;
+}
+@media screen and (max-width: 700px){
+    .form-row{
+        flex: 1;
+        flex-direction: column;
+    }
+    .form-col div h4{
+        font-size: 12px;
+        line-height: 25px;
+        text-align: left;
+    }
+}
+
+.map iframe{
+    width: 70%;
+    height: 50vh; /* Map takes half of the viewport height */
+    max-height: 500px; /* Optional: limits the height of the map */
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin: auto;
+}
+
+.fa{
+    font-size: 50px;
+    color: rgb(12, 203, 203);
+    margin-right: 25px;
+    margin: 10px;
+}
+
+.form-col div h4{
+    color: rgb(15, 14, 61);
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 5px;
+
+}
+
+.form-col div p{
+    padding: 0;
+    font-size: 13px;
+    text-align: left;
+}
+
+.form-col input, .form-col textarea{
+    width: 100%;
+    color: rgb(7, 6, 63);
+    border: 1px solid rgb(66, 44, 110);
+    padding: 15px;
+    outline: none;
+    margin-bottom: 17px;
+    border-radius: 5px;
+}
+
+.form-col input:hover, .form-col textarea:hover{
+    border: 2px solid rgb(12, 203, 203);
+    
+}
+
+.form-col button{
+    position: relative;
+    float: left;
+    background: rgb(15, 14, 61);
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    border-radius: 20px;
+    font-weight: 600;
+    padding: 12px 14px;
+    transition: 0.5s;
+}
+
+
+.form-col button:hover{
+    box-shadow:  0 0 20px 0 rgb(15, 14, 61);
+    transition: .5s;
+}
+
+h1{
+    font-size: 35px;
+    color:rgb(15, 14, 61);
+    margin-bottom: 3%;
+}
+
+.footer {
+    background: rgb(13, 13, 82);
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+    margin-top: 2em;
+}
+
+footer p {
+    margin: 0;
+}
